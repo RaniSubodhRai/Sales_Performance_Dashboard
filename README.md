@@ -1,4 +1,4 @@
- Syntecxhub Sales Performance Dashboard
+Sales Performance Dashboard
 
 Project Overview
 A Sales Performance Dashboard created using Power BI to analyze sales, profit, growth, products, regions, and categories.
